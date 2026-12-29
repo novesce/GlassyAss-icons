@@ -1,0 +1,8 @@
+*.apk
+*.apks
+*.aab
+*.so
+*.class
+__pycache__/
+/optional/local/
+/optional/packs/
