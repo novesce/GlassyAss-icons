@@ -12,6 +12,10 @@ wallpapers	Starter wallpapers	wallpaper	background	0	res/drawable-xxhdpi-v4/im_b
 backgrounds	Intro backgrounds	wallpaper	home	0	res/drawable-nodpi-v4/super_intro_home_wallpaper.webp
 backgrounds	Intro backgrounds	wallpaper	crown	0	res/drawable-nodpi-v4/super_intro_theme_wallpaper.webp
 backgrounds	Intro backgrounds	wallpaper	intro	0	assets/obd6/intro2_wall.webp
+gold-glass	Gold glass	icon	camera_icon	0	assets/obd6/glass_camera.webp
+gold-glass	Gold glass	icon	message_icon	0	assets/obd6/glass_message.webp
+gold-glass	Gold glass	icon	music_icon	0	assets/obd6/glass_music.webp
+gold-glass	Gold glass	icon	weather_icon	0	assets/obd6/glass_sun.webp
 flat	Flat icons	icon	calculator_icon	0	res/mipmap-xxxhdpi-v4/calculator_icon.webp
 flat	Flat icons	icon	calendar_icon	0	res/mipmap-xxxhdpi-v4/calendar_icon.webp
 flat	Flat icons	icon	call_icon	0	res/mipmap-xxxhdpi-v4/call_icon.webp

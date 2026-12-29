@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 PACKS = ROOT / "packs"
 RELEASE = ROOT / "local/optional-v1"
-PUBLIC = {"presets", "wallpapers", "backgrounds", "flat", "round", "classic", "classic-round",
+PUBLIC = {"presets", "wallpapers", "backgrounds", "flat", "round", "classic", "classic-round", "gold-glass",
           *(f"intro-{i}" for i in range(10))}
 
 

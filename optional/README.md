@@ -6,6 +6,7 @@ Open **Themes → Optional themes & icons** in GlassyAss. Choose a pack to downl
 | --- | --- |
 | wallpapers | Eight starter wallpapers, the default wallpaper and a background |
 | backgrounds | Three additional introductory wallpapers |
+| gold-glass | Four original glass tiles for Camera, Messages, Music and Weather (sun) from the welcome artwork |
 | flat, round, classic, classic-round | 27, 26, 27 and 22 icons respectively for matching app roles |
 | intro-0 through intro-9 | A wallpaper with a sample strip of icons and a widget preview. Only the wallpaper is applied. The samples are flattened pictures and have no individual app bindings. |
 | presets | 60 visual styles for rendering icons. Some original effects are approximated. |
@@ -24,4 +25,4 @@ cmp optional/mapping.tsv optional/packs/mapping.tsv
 cmp ../GlassyAss/native/theme_pack_pins.inc optional/packs/theme_pack_pins.inc
 ```
 
-The builder checks the base and xxhdpi split digests. The staging script verifies each archive and writes only the 17 listed ZIPs and catalog. Other comparison files remain local.
+The builder checks the base and xxhdpi split digests. The staging script verifies each archive and writes only the 18 listed ZIPs and catalog. Other comparison files remain local.
